@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
 
   // Evita que `next dev` genere AGENTS.md y CLAUDE.md en la raiz del repo.
   agentRules: false,
+  // Desde Next 16.5 `next dev` tambien escribe AGENTS.md con avisos de actualizacion.
+  experimental: { agentUpgrade: false },
 
   /*
    * No se define `output`: Amplify Hosting despliega este proyecto en modo SSR
