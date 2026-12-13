@@ -1,7 +1,7 @@
-import arcaneStudio from '@/assets/capturas/arcane-studio.webp'
 import eternology from '@/assets/capturas/eternology.webp'
 import institutoSapereAude from '@/assets/capturas/instituto-sapere-aude.webp'
 import losCabosWeddings from '@/assets/capturas/los-cabos-weddings.webp'
+import midalDigital from '@/assets/capturas/midal-digital.webp'
 import tmhLogistica from '@/assets/capturas/tmh-logistica.webp'
 import type { Proyecto } from '@/types/proyecto'
 
@@ -38,13 +38,13 @@ export const PROYECTOS_DESTACADOS: readonly Proyecto[] = [
     textoBoton: 'Visitar sitio',
   },
   {
-    img: arcaneStudio,
-    altImg: 'Captura de la web de Arcane Studio',
-    titulo: 'Arcane Studio',
+    img: midalDigital,
+    altImg: 'Captura de la web de Midal Digital',
+    titulo: 'Midal Digital',
     lenguaje: 'AWS',
     descripcion:
       'Web de agencia en Next.js bilingüe con GitLab CI (SAST) y despliegue en AWS Amplify.',
-    link: 'https://www.arcanestudioagency.com',
+    link: 'https://midal-digital.com/',
     textoBoton: 'Visitar sitio',
   },
   {
