@@ -4,6 +4,7 @@ import Experiencia from '@/components/experiencia/Experiencia'
 import Proyectos from '@/components/proyectos/Proyectos'
 import MasProyectos from '@/components/mas-proyectos/MasProyectos'
 import SobreMi from '@/components/sobre-mi/SobreMi'
+import Minijuego from '@/components/minijuego/Minijuego'
 import Contacto from '@/components/contacto/Contacto'
 import Footer from '@/components/footer/Footer'
 
@@ -23,6 +24,7 @@ export default function Home() {
         <Proyectos />
         <MasProyectos />
         <SobreMi />
+        <Minijuego />
         <Contacto />
       </main>
       <Footer />

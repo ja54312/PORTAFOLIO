@@ -14,7 +14,7 @@ export default function Contacto() {
     <section id="contacto" className={styles.seccion} aria-labelledby="titulo-contacto">
       <div className={styles.tarjeta}>
         <div className={styles.brillo} aria-hidden="true" />
-        <p className={styles.numero}>05. Contacto</p>
+        <p className={styles.numero}>06. Contacto</p>
         <h2 id="titulo-contacto" className={styles.titulo}>
           ¿Construimos algo juntos?
         </h2>
